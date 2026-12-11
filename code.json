@@ -1,0 +1,100 @@
+{
+  "name": "mita-ssa-tool",
+  "version": "4.2.0",
+  "description": "Progressive Web App that lets State Medicaid Agencies self-assess Medicaid Enterprise maturity using the MITA 4.0 ORBIT Maturity Model.",
+  "longDescription": "The MITA 4.0 State Self-Assessment Tool is a Progressive Web App that helps State Medicaid Agencies evaluate the maturity of their Medicaid Enterprise Systems across 72 capability areas using the ORBIT Maturity Model (Business Architecture, Information, and Technology dimensions, plus a combined Enterprise Governance assessment). It offers a dashboard by domain and layer, guided assessments with question checklists and evidence tracking, attachments, snapshots and history, and an offline Excel workbook. All data stays in the user's browser (IndexedDB); nothing is sent to a server. It works offline once loaded and is built to WCAG 2.1 AA.",
+  "status": "Beta",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "GPL-3.0-only",
+        "URL": "https://github.com/Enterprise-CMCS/mita-ssa-tool/blob/main/LICENSE"
+      }
+    ],
+    "usageType": [
+      "openSource"
+    ],
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/mita-ssa-tool",
+  "repositoryHost": "github.com/Enterprise-CMCS",
+  "repositoryVisibility": "public",
+  "homepageURL": "https://enterprise-cmcs.github.io/mita-ssa-tool/",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 20012,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [
+    "web"
+  ],
+  "categories": [
+    "data-collection",
+    "data-visualization"
+  ],
+  "softwareType": "standalone/web",
+  "languages": [
+    "TypeScript",
+    "JavaScript",
+    "Python"
+  ],
+  "maintenance": "contract",
+  "contractNumber": [],
+  "SBOM": "https://github.com/Enterprise-CMCS/mita-ssa-tool/network/dependencies",
+  "relatedCode": [
+    {
+      "name": "mita-4.0",
+      "URL": "https://github.com/Enterprise-CMCS/mita-4.0",
+      "isGovernmentRepo": true
+    },
+    {
+      "name": "mita-mgb",
+      "URL": "https://github.com/Enterprise-CMCS/mita-mgb",
+      "isGovernmentRepo": true
+    }
+  ],
+  "reusedCode": [],
+  "partners": [],
+  "date": {
+    "created": "2025-11-14T17:32:46Z",
+    "lastModified": "2026-10-21T18:27:16Z",
+    "metadataLastUpdated": "2026-12-11T20:30:00Z"
+  },
+  "tags": [
+    "mita",
+    "mita-4.0",
+    "medicaid",
+    "self-assessment",
+    "maturity-model",
+    "orbit",
+    "pwa"
+  ],
+  "contact": {
+    "email": "MITAGovBoard@cms.hhs.gov",
+    "name": "MITA Governance Board"
+  },
+  "feedbackMechanism": "https://github.com/Enterprise-CMCS/mita-ssa-tool/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "application",
+  "userInput": true,
+  "fismaLevel": "low",
+  "group": "CMS/CMCS",
+  "projects": [
+    "MITA"
+  ],
+  "systems": [],
+  "subsetInHealthcare": [
+    "medicaid",
+    "policy"
+  ],
+  "userType": [
+    "government"
+  ],
+  "maturityModelTier": 2
+}
